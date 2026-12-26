@@ -18,7 +18,7 @@ Application web de commande en ligne pour un restaurant de restauration rapide.
 Le client parcourt le menu, remplit son panier et confirme sa commande et gère aussi son compte;
 l’administrateur suit les commandes et les gères ainsi que les comptes clients.
 
-Projet de fin d’études de licence professionnelle, FST Settat (2019/2020).
+Projet de fin d’études de licence professionnelle, FST Settat (2020).
 
 ## ✨ Fonctionnalités
 
