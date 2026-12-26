@@ -15,8 +15,8 @@
 
 ## 📌 À propos
 Application web de commande en ligne pour un restaurant de restauration rapide.
-Le client parcourt le menu, remplit son panier et confirme sa commande ;
-l’administrateur suit les commandes depuis son espace.
+Le client parcourt le menu, remplit son panier et confirme sa commande et gère aussi son compte;
+l’administrateur suit les commandes et les gères ainsi que les comptes clients.
 
 Projet de fin d’études de licence professionnelle, FST Settat (2019/2020).
 
@@ -24,17 +24,17 @@ Projet de fin d’études de licence professionnelle, FST Settat (2019/2020).
 
 | 👤 Client | 🛠️ Administrateur |
 |---|---|
-| Inscription et connexion | Liste des clients |
+| Inscription et connexion | gestion des comptes clients |
 | Réinitialisation du mot de passe par e-mail | Commandes en attente |
 | Menu et panier | Suppression des commandes traitées |
-| Confirmation de commande par e-mail | Modification de son mot de passe |
+| Confirmation de commande par e-mail | gestion de profil |
 | Gestion du profil et formulaire de contact | |
 
 ## 📸 Aperçu
 
 | Menu et panier | Commande | Contact |
 |:---:|:---:|:---:|
-| <img src="screenshots/connexion.png" width="260"> | <img src="screenshots/inscription.png" width="260"> | <img src="screenshots/acceuil.png" width="260"> |
+| <img src="screenshots/connexion.png" width="260"> | <img src="screenshots/inscription.png" width="260"> | <img src="screenshots/commande.png" width="260"> | <img src="screenshots/email_confirmation.jpg" width="260"> | 
 
 ## 🚀 Lancer le projet
 1. Installer **WampServer** et copier le projet dans `C:\wamp64\www\quick-delices`.
