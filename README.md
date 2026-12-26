@@ -32,7 +32,7 @@ Projet de fin d’études de licence professionnelle, FST Settat (2020).
 
 ## 📸 Aperçu
 
-| Menu et panier | Commande | Contact |
+| Menu et panier | Commande | Commande |
 |:---:|:---:|:---:|
 | <img src="screenshots/connexion.png" width="260"> | <img src="screenshots/inscription.png" width="260"> | <img src="screenshots/commande.png" width="260"> | <img src="screenshots/email_confirmation.jpg" width="260"> | 
 
