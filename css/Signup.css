@@ -1,0 +1,170 @@
+@import url('https://fonts.googleapis.com/css?family=Niconne&display=swap');
+@import url('https://fonts.googleapis.com/css?family=Teko:300,400&display=swap');
+
+
+
+*{
+	margin: 0px;
+	padding: 0px;
+}
+
+body{
+	background: linear-gradient(rgba(31,31,31,.80),rgba(31,31,31,.80)), url("../images/fond.jpg") no-repeat;	
+	background-size: cover;
+	background-attachment: fixed;
+	color: #e0e0e0;
+}
+
+img{
+	width: 30%;
+	height: 30%;
+	margin-top: 25%;
+	margin-left: 180px;
+	margin-bottom: 50px;
+
+}
+
+p{
+	font-size: 14px;
+	padding-right: 30px;
+
+}
+h3{
+	font-size: 20px;
+	margin-top: 20px;
+}
+
+.icons-pen{
+	font-size: 30px;
+	margin-left: 130px;
+	margin-top: 20px;
+}
+
+.col-md-5{
+	margin-top: 80px;
+	box-shadow: -1px 1px 20px 2px grey;
+	background : rgba(255,255,255, .1);
+	border-top-right-radius: 90px;
+	border-bottom-left-radius: 90px;
+	height: 550px;
+	overflow: hidden;
+}
+
+.champs{
+	background-color: transparent;
+	border-radius: 0px;
+	border: 0px;
+	border-bottom: 1px solid #647575;
+	margin-left: 60px;
+	margin-bottom: 20px;
+	width: 330px;
+	color: white;
+	outline: none;
+}
+
+.check-box{
+	margin: 10px 10px 10px 0;
+	margin-left: 80px;
+}
+
+.mdp_oublie{
+	margin-top: 0px;
+	margin-left: 95px;
+	color: grey;
+}
+
+#login{
+	position: relative;
+	top: 70px;
+}
+
+#register{
+	position: absolute;
+	top: 150px;
+	right: 450px;
+}
+
+span{
+	font-size: 14px;
+	bottom: 68px;
+}
+
+
+.button-box{
+	width: 400px;
+	margin: 35px auto;
+	position: relative;
+	box-shadow: 0 0 20px 2px #f48804;
+	border-radius: 30px;
+}
+
+.btnsignup{
+	padding-top: 15px;
+	padding-bottom: 20px;
+	cursor: pointer;
+	background: transparent;
+	position: relative;
+	width: 170px;
+	color: white;
+}
+
+#btnn{
+	top: -10px;
+	left: 0;
+	margin-top: 10px;
+	background: linear-gradient(to right, #f48804, #647575);
+	position: absolute;
+	border-radius: 30px;
+	width: 220px;
+	height: 100%;
+	transition: .5px;
+}
+
+.btncnx{
+	width: 50%;
+	margin-left: 25%;
+	display: block;
+}
+
+.btncompte{
+	width: 160px;
+	margin-left: 80px;
+}
+
+.btnannuler{
+	margin-top: 20px;
+	width: 120px;
+}
+
+.btnannuler,
+.btncompte,
+.btncnx{
+	margin-top: 20px;
+	margin-bottom: 30px;
+	color: #f48804 !important;
+	border: 1px solid #f48804;
+	transition: background-color 650ms;
+}
+
+.btnannuler:hover,
+.btncompte:hover,
+.btncnx:hover{
+	color: #fff !important;
+	background-color: #f48804;
+	outline: 0;
+}
+
+.btn:focus {
+    outline: 0 !important;
+    box-shadow: none;
+}
+
+.p_mdp{
+	margin-left: 10px;
+	margin-top: 50px;
+	margin-bottom: 80px;
+	font-size: 15px;
+}
+
+
+
